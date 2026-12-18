@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Joint dispatch and transmission under constrained IoT: a CTDE study (research scaffold)"
+authors:
+  - family-names: Dantas
+    given-names: Fernando Sabino
+repository-code: "https://github.com/fsd-dantas/ctde-aoi-building-coordination"
+license: CC-BY-4.0
